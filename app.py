@@ -18,7 +18,7 @@ def load_data():
     except:
         # Fallback to absolute Google Drive path if running locally with Drive mounted
         df = pd.read_csv("/content/drive/MyDrive/python /air_quality_processed.csv")
-    df["Datetime"] = pd.to_Datetime(df["Datetime"])
+    df["datetime"] = pd.to_datetime(df["datetime"])
     return df
 
 try:
