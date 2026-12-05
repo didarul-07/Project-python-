@@ -14,7 +14,7 @@ def load_data():
     # In your GitHub repo, you can upload a sample of the CSV or place it in the same directory
     # For this script, we point to the Google Drive file or a relative path 'air_quality_processed.csv'
     try:
-        df = pd.read_csv("air_quality_processed.csv")
+        df = pd.read_csv("air_quality_index_processed.csv")
     except:
         # Fallback to absolute Google Drive path if running locally with Drive mounted
         df = pd.read_csv("/content/drive/MyDrive/python /air_quality_processed.csv")
